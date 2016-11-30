@@ -1,4 +1,5 @@
-Welcome to the Go-Project wiki!
+Welcome to the Go-Project wiki!<br>
+
 This Wiki is about our 4th year emerging technologies project using Go, CouchDb and Angular 2. 
 
 #Introduction
