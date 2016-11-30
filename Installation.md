@@ -1,4 +1,3 @@
-#Installation
 ##Install the necessary technologies: 
 
 Download and install the latest version of Go: https://golang.org/dl/<br>
