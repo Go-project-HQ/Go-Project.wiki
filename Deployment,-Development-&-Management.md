@@ -15,3 +15,6 @@ Setting up the Ubuntu Server on Azure involved creating a Virtual Machine and in
 
 #Development
 The project was both developed and tested on Windows 10 and Ubuntu 16.04 LTS
+
+#Project Management
+We used slack (https://slack.com/is) for managing our team communications and we used GitHub for managing our source control and issue tracking.
